@@ -1,3 +1,18 @@
+# [3.0.0](https://github.com/CoCreateJS/css-parser/compare/v2.0.1...v3.0.0) (2026-12-04)
+
+
+* feat!: use camelCase identity fields ([81b0e53](https://github.com/CoCreateJS/css-parser/commit/81b0e5383ae876d5153b3976b285bbeafb3015d0))
+
+
+### Bug Fixes
+
+* remove local-storage dependency and use window.localStorage directly ([eb0d4bd](https://github.com/CoCreateJS/css-parser/commit/eb0d4bd5b8a52e8c193591d414424280d9a4db17))
+
+
+### BREAKING CHANGES
+
+* Replace organization_id and user_id contracts with organizationId and userId.
+
 ## [2.0.1](https://github.com/CoCreateJS/css-parser/compare/v2.0.0...v2.0.1) (2026-11-07)
 
 
