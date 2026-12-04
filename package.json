@@ -36,9 +36,9 @@
   },
   "main": "./src/index.js",
   "dependencies": {
-    "@cocreate/observer": "^2.0.1"
+    "@cocreate/observer": "^2.0.2"
   },
   "devDependencies": {
-    "@cocreate/webpack": "^2.0.1"
+    "@cocreate/webpack": "^2.0.2"
   }
 }
