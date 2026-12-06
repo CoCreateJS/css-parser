@@ -1,16 +1,18 @@
 {
   "name": "@cocreate/css-parser",
   "version": "3.0.0",
-  "description": "A simple css-parser component in vanilla javascript. Easily configured using HTML5 data-attributes and/or JavaScript API.",
+  "description": "Declarative browser CSS parser that reads linked stylesheets, derives reusable class rules, and updates generated styles as elements change.",
   "keywords": [
+    "javascript",
+    "browser",
+    "css",
     "css-parser",
-    "low-code",
-    "realtime",
-    "realtime-framework",
-    "collaboration",
-    "shared-editing",
-    "html5-framework",
-    "javascript-framework"
+    "cssom",
+    "stylesheet",
+    "html",
+    "declarative",
+    "dom",
+    "cocreatejs"
   ],
   "publishConfig": {
     "access": "public"
