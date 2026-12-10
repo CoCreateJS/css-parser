@@ -1,3 +1,10 @@
+## [3.0.1](https://github.com/CoCreateJS/css-parser/compare/v3.0.0...v3.0.1) (2026-12-10)
+
+
+### Bug Fixes
+
+* update dependencies and release automation ([c513efd](https://github.com/CoCreateJS/css-parser/commit/c513efd8409b433df357bf2d1700f113ab4c384b))
+
 # [3.0.0](https://github.com/CoCreateJS/css-parser/compare/v2.0.1...v3.0.0) (2026-12-04)
 
 
