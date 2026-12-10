@@ -1,6 +1,6 @@
 {
   "name": "@cocreate/css-parser",
-  "version": "3.0.1",
+  "version": "3.0.2",
   "description": "Declarative browser CSS parser that reads linked stylesheets, derives reusable class rules, and updates generated styles as elements change.",
   "keywords": [
     "javascript",
