@@ -32,7 +32,7 @@
 			margin-top: 0px;
 		}
 
-		.hide-nav + #menuL {
+		nav[data-scroll-direction="down"] + #menuL {
 			margin-top: 0px;
 			max-height: -moz-available;
 			max-height: -webkit-fill-available;
@@ -83,9 +83,8 @@
 		<nav
 			class="nav display:flex align-items:center background:blue:hover padding-top:10px padding-bottom:10px"
 			content_id="content"
-			scroll="sticky-nav,hide-nav"
-			scroll-up="10"
-			scroll-down="10"
+			scroll-up-target="$document" scroll-up.data-scroll-direction="up"
+			scroll-down-target="$document" scroll-down.data-scroll-direction="down"
 			array="files"
 			object="60395ef42b3ac232657040fd"
 			key="src"></nav>

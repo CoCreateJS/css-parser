@@ -30,7 +30,10 @@
 			type="text/css"
 			save="true" />
 		<link rel="manifest" href="/manifest.webmanifest" />
-	</head>
+	<style>
+[intersection-is-visible="true"] { color: dodgerblue; }
+</style>
+</head>
 
 	<style type="text/css">
 		.cocreate-badge {
@@ -47,9 +50,8 @@
 		<nav
 			class="width:100% display:flex align-items:center background:transparent padding-top:10px padding-bottom:10px"
 			content_id="content"
-			scroll="sticky-nav,"
-			scroll-up="5"
-			scroll-down="5"
+			scroll-up-target="$document" scroll-up.data-scroll-direction="up"
+			scroll-down-target="$document" scroll-down.data-scroll-direction="down"
 			path="../"
 			src="../components/navbar.html"></nav>
 		<sidenav
@@ -132,9 +134,7 @@
 					<div
 						id="css-parser-usage"
 						class="margin-top:80px border-bottom:1px_solid_lightgrey"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#css-parser-usage-section">
+						intersection intersection-trigger="both">
 						<span
 							class="display:flex align-items:center width:fit-content"
 							hover="display:block!important"
@@ -1025,9 +1025,7 @@
 					<div
 						id="css-parser-demo"
 						class="border-bottom:1px_solid_lightgrey"
-						scroll
-						scroll-intersect="color:dodgerblue"
-						scroll-query="#css-parser-demo-section">
+						intersection intersection-trigger="both">
 						<span
 							class="display:flex align-items:center width:fit-content"
 							hover="display:block!important"
